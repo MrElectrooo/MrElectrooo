@@ -5,7 +5,7 @@ Desarrollo plugins y mods para Minecraft Java, integraciones con Discord y webs 
 Uso IA como herramienta de desarrollo, pero reviso, pruebo y entiendo cada línea que entrego.
 
 ## 🛠️ Qué ofrezco
-- Plugins personalizados para servidores Minecraft Java (Paper 1.21.11 a 26.3)
+- Plugins personalizados para servidores Minecraft Java.
 - Mods sencillos y personalizados con Fabric
 - Integraciones con Discord (bots, embeds, vinculación de cuentas)
 - Webs y paneles para servidores
@@ -31,7 +31,7 @@ I build Minecraft Java plugins and mods, Discord integrations and full stack web
 I use AI as a development tool, but I review, test and understand every line I ship.
 
 ### 🛠️ What I offer
-- Custom plugins for Minecraft Java servers (Paper 1.21.11 to 26.3)
+- Custom plugins for Minecraft Java servers.
 - Simple custom mods with Fabric
 - Discord integrations (bots, embeds, account linking)
 - Websites and dashboards for Minecraft servers
