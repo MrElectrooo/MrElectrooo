@@ -22,7 +22,7 @@ Java · Paper API · Fabric · Gradle · Discord API · Git
 [YouTube](https://www.youtube.com/@MrElectroooo) · [X](https://x.com/MrElectrooooo) · [Twitch](https://twitch.tv/mrelectrooooo) · [Discord](https://discord.gg/hb6HCaDsvF)
 
 <details>
-<summary>🇺🇸 Read in English</summary>
+<summary>🌐 Read in English</summary>
 
 ## Hi, I'm MrElectrooo 👋
 
