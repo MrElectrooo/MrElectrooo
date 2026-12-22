@@ -28,7 +28,7 @@ Java · Paper API · Fabric · Gradle · Discord API · Git
 
 IT Engineering student (Information Technologies and Digital Innovation).
 I build Minecraft Java plugins and mods, Discord integrations and full stack web apps.
-I use AI as a development tool, but I review, test and understand every line I ship.
+
 
 ### 🛠️ What I offer
 - Custom plugins for Minecraft Java servers.
