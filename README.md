@@ -2,7 +2,7 @@
 
 Estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital.
 Desarrollo plugins y mods para Minecraft Java, integraciones con Discord y webs full stack.
-Uso IA como herramienta de desarrollo, pero reviso, pruebo y entiendo cada línea que entrego.
+
 
 ## 🛠️ Qué ofrezco
 - Plugins personalizados para servidores Minecraft Java.
